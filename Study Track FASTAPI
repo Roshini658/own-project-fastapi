@@ -1,0 +1,129 @@
+# StudyTrack API
+
+A simple Task Management REST API built using **Python, FastAPI, and Pydantic**. This project allows users to create, view, update, and delete tasks through API endpoints.
+
+## Project Overview
+
+StudyTrack API is a beginner-friendly backend project developed to understand how REST APIs work using FastAPI.
+
+Each task contains an ID, title, description, and completion status. Users can perform basic CRUD operations (Create, Read, Update, and Delete) on tasks.
+
+## Technologies Used
+
+- **Python** – Backend programming language
+- **FastAPI** – Framework for building REST APIs
+- **Pydantic** – Data validation and request handling
+- **Uvicorn** – ASGI server to run the application
+- **Requests** – Python library for sending API requests
+- **uv** – Python project and dependency management
+
+## Project Structure
+
+```text
+studytrack-api/
+│
+├── main.py
+├── router.py
+├── endpoint.py
+├── request.py
+├── README.md
+├── .gitignore
+├── pyproject.toml
+└── .venv/
+```
+
+## Features
+
+- Create a new task.
+- Retrieve all tasks.
+- Retrieve a specific task using its ID.
+- Update existing task details.
+- Delete a task.
+- Validate incoming data using Pydantic.
+- Handle errors using FastAPI HTTPException.
+- Automatically generate API documentation using Swagger UI.
+
+## Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Navigate to the Project Folder
+
+```bash
+cd studytrack-api
+```
+
+### 3. Install Dependencies
+
+```bash
+uv sync
+```
+
+### 4. Run the FastAPI Server
+
+```bash
+uv run uvicorn main:app --reload
+```
+
+The API will run at:
+
+`http://127.0.0.1:8000`
+
+## API Documentation
+
+FastAPI automatically generates interactive API documentation.
+
+Open the following URL in your browser:
+
+`http://127.0.0.1:8000/docs`
+
+You can test all API endpoints directly using Swagger UI.
+
+## API Endpoints
+
+| HTTP Method | Endpoint | Description |
+|---|---|---|
+| POST | `/tasks` | Create a new task |
+| GET | `/tasks` | Get all tasks |
+| GET | `/tasks/{task_id}` | Get a specific task |
+| PUT | `/tasks/{task_id}` | Update a task |
+| DELETE | `/tasks/{task_id}` | Delete a task |
+
+## Running the Request Script
+
+You can also test the API using the Python request script.
+
+Open a second terminal while the FastAPI server is running and execute:
+
+```bash
+uv run python request.py
+```
+
+This script demonstrates creating, retrieving, updating, and deleting a task.
+
+## Learning Outcomes
+
+Through this project, I learned:
+
+- How REST APIs work.
+- How to build APIs using FastAPI.
+- How to organize code using separate Python files.
+- How to use API routers and endpoints.
+- How to validate request data using Pydantic models.
+- How to handle HTTP errors.
+- How to test API endpoints using Swagger UI and the Requests library.
+
+## Future Improvements
+
+- Connect the API to a database.
+- Add user authentication.
+- Add task filtering and searching.
+- Implement persistent data storage.
+
+## Author
+
+Developed as a hands-on Python and FastAPI learning project.
